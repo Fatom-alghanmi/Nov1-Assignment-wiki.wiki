@@ -1,0 +1,1 @@
+! [business idea] (https://github.com/Fatom-alghanmi/Nov1-Assignment-wiki/blob/main/image/d442e2c2-80fb-4dec-a42d-83a572855486.jpeg)
