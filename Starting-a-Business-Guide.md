@@ -67,7 +67,6 @@ This project is licensed under the Apache License 2.0. See the [LICENSE](http://
 
 
 
-## Footer
 
 Thank you for exploring our **Starting Up a Business Guide**! We hope you found the information valuable as you embark on your entrepreneurial journey.
 
