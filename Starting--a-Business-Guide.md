@@ -64,7 +64,9 @@ Thank you for your interest in contributing to this guide! Here’s how you can 
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](https://opensource.org/licenses/MIT) file for details.
+This project is licensed under the Apache License 2.0. See the [LICENSE](http://www.apache.org/licenses/) file for details.
+
+### Apache License 2.0
 
 
 
