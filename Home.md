@@ -1,4 +1,4 @@
-# **Alghanmi - Creative Entrepreneur & Mobile Web Development Student**
+# **Creative Entrepreneur & Mobile Web Development Student**
 
 ---
 
@@ -11,7 +11,7 @@ I’m deeply passionate about design and committed to continuously learning new 
 ---
 
 ## **Table of Contents**
-- [Description](#description)
+
 - [Professional Background](#professional-background)
 - [Installation](#installation)
 - [Usage](#usage)
