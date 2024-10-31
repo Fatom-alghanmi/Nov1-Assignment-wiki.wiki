@@ -48,7 +48,16 @@ This setup of tools and workspace will help streamline communication, ensure a s
 
 **Hand of Creations** is a platform for:
 - Selling handmade resin jewelry and creative art pieces.
-- Engaging with a community of artists and enthusiasts.
+- Engaging with a community of artists and enthusiasts through workshops and online tutorials.
+- Providing customers with unique, customized pieces designed for their individual tastes.
+
+### **How to Use Hand of Creations:**
+1. **Visit the Website**: Check out the latest collections and featured artworks.
+2. **Browse Products**: Navigate through various categories such as jewelry, home decor, and personalized gifts.
+3. **Place an Order**: Follow the checkout process to purchase items or contact me for custom orders.
+4. **Engage on Social Media**: Follow Hand of Creations on social media for updates, promotions, and community engagement.
+
+---
 
 ---
 
