@@ -54,14 +54,9 @@ This setup of tools and workspace will help streamline communication, ensure a s
 
 ## **Contributing**
 
-I welcome feedback and collaboration! Feel free to connect through:
+I welcome feedback and collaboration! If you're interested in contributing to my projects, please reach out via email. Your ideas and suggestions are always appreciated.
 
 - **Email**: [contact@handofcreations.com](mailto:contact@handofcreations.com)
-- **Social Media**:
-
-  <a href="https://instagram.com/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram" width="25"/></a>
-  <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" alt="LinkedIn" width="25"/></a>
-  <a href="https://facebook.com/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="Facebook" width="25"/></a>
 
 ---
 
