@@ -85,11 +85,9 @@ Content © 2024 by Alghanmi. All rights reserved.
 
 ## **Connect with Us**
 
-<a href="https://yourwebsite.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/domain.png" alt="Website" width="25"/></a>
-<a href="https://instagram.com/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram" width="25"/></a>
-<a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" alt="LinkedIn" width="25"/></a>
-<a href="https://facebook.com/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="Facebook" width="25"/></a>
-<a href="https://twitter.com/yourprofile" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" alt="Twitter" width="25"/></a>
+<a href="https://github.com/fatom-alghanmi" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/domain.png" alt="Website" width="25"/></a>
+<a href="https://www.instagram.com/craftsbyalghanmia/profilecard/?igsh=M2c2YjR3MzY4bmwx" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram" width="25"/></a>
+<a href="https://www.linkedin.com/in/fatom-al-ghanmi-8690a351/" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/linkedin.png" alt="LinkedIn" width="25"/></a>
 
 ---
 
